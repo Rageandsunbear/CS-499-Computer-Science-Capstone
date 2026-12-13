@@ -1,0 +1,17 @@
+<nav class="navbar navbar-default">
+  <div class="container-fluid">
+    <a class="navbar-brand" routerLink="/">
+      <img src="assets/images/logo.png" alt="Travlr Getaways" class="navbar-logo">
+      Travlr Getaways Admin!
+    </a>
+    <ul class="nav navbar-nav">
+      <li routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+        <a routerLink="/">Trips</a>
+      </li>
+    </ul>
+    <ul class="nav navbar-nav navbar-right">
+      <li *ngIf="!isLoggedIn()"><a routerLink="/login">Log In</a></li>
+      <li *ngIf="isLoggedIn()"><a routerLink="/" (click)="onLogout()">Log Out</a></li>
+    </ul>
+  </div>
+</nav>

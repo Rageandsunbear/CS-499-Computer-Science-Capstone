@@ -1,0 +1,11 @@
+<div *ngIf="errorMessage" role="alert" class="alert alert-danger">{{ errorMessage }}</div>
+<div *ngIf="message" class="alert alert-info">{{ message }}</div>
+
+<div *ngIf="isLoggedIn()">
+  <button (click)="addTrip()" class="btn btn-info">Add Trip</button>
+</div>
+<div class="row g-0">
+  <div *ngFor="let trip of trips" class="col-auto">
+    <app-trip-card [trip]="trip" class="card-deck"></app-trip-card>
+  </div>
+</div>

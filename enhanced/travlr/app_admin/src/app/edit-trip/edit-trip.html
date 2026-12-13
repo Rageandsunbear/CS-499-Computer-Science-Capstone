@@ -1,0 +1,21 @@
+<h3>Edit Trip</h3>
+<form *ngIf="editForm" [formGroup]="editForm" (ngSubmit)="onSubmit()" class="m-3" style="max-width: 40rem;" novalidate>
+  <div *ngIf="errorMessage" role="alert" class="alert alert-danger">{{ errorMessage }}</div>
+
+  <div class="mb-2" *ngFor="let field of ['code', 'name', 'length', 'start', 'resort', 'perPerson', 'image']">
+    <label [for]="field" class="form-label">{{ field }}</label>
+    <input [id]="field" [formControlName]="field" [type]="field === 'start' ? 'date' : 'text'" class="form-control"
+      [class.is-invalid]="submitted && f[field].errors">
+    <div class="invalid-feedback">{{ field }} is missing or not in the expected format</div>
+  </div>
+
+  <div class="mb-2">
+    <label for="description" class="form-label">description</label>
+    <textarea id="description" formControlName="description" rows="5" class="form-control"
+      [class.is-invalid]="submitted && f['description'].errors"></textarea>
+    <div class="invalid-feedback">description is required (basic formatting tags only)</div>
+  </div>
+
+  <button type="submit" class="btn btn-info" [disabled]="saving">Save</button>
+  <a routerLink="/" class="btn btn-secondary ms-2">Cancel</a>
+</form>

@@ -1,0 +1,21 @@
+<h3>Add Trip</h3>
+<form [formGroup]="addForm" (ngSubmit)="onSubmit()" class="m-3" style="max-width: 40rem;">
+  <input type="hidden" formControlName="_id">
+
+  <div class="mb-2" *ngFor="let field of ['code', 'name', 'length', 'start', 'resort', 'perPerson', 'image']">
+    <label [for]="field" class="form-label">{{ field }}</label>
+    <input [id]="field" [formControlName]="field" type="text" class="form-control"
+      [class.is-invalid]="submitted && f[field].errors">
+    <div class="invalid-feedback">{{ field }} is required</div>
+  </div>
+
+  <div class="mb-2">
+    <label for="description" class="form-label">description</label>
+    <textarea id="description" formControlName="description" rows="5" class="form-control"
+      [class.is-invalid]="submitted && f['description'].errors"></textarea>
+    <div class="invalid-feedback">description is required</div>
+  </div>
+
+  <button type="submit" class="btn btn-info">Save</button>
+  <a routerLink="/" class="btn btn-secondary ms-2">Cancel</a>
+</form>
