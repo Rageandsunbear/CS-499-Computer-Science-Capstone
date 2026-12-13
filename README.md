@@ -22,6 +22,10 @@ The original and enhanced versions are included to demonstrate the development p
 
 ### 2. Algorithms and Data Structures – Pirate Treasure Maze
 
+**Original Project:** [View Original Project](CS%20499%20Milestone%20Three/original)
+
+**Enhanced Project:** [View Enhanced Project](CS%20499%20Milestone%20Three/Enhance)
+
 This project uses reinforcement learning, machine learning languages or MLL and Q-Learning to train an intelligent agent to navigate a maze and locate treasure.
 
 The enhancement work focuses on improving the agent's learning behavior, performance, and stability. It also explores how learning parameters and decision-making strategies affect the agent's ability to complete the maze efficiently. I was able to give different styles or methods of learning based on the intensity or level of speed at which the learning would occur. This allows users to create a more personalized experience based on their needs and purpose.
@@ -29,6 +33,10 @@ The enhancement work focuses on improving the agent's learning behavior, perform
 This project demonstrates my understanding of artificial intelligence, machine learning concepts, algorithms, and data structures.
 
 ### 3. Databases – Grazioso Salvare
+
+**Original Project:** [View Original Project](CS%20499%20Milestone%20Four/original)
+
+**Enhanced Project:** [View Enhanced Project](CS%20499%20Milestone%20Four/Enhance)
 
 This project uses Python and MongoDB to manage animal shelter records for the Grazioso Salvare organization.
 
