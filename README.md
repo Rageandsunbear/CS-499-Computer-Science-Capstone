@@ -1,5 +1,11 @@
 # CS 499 – Computer Science Capstone
 
+## Professional Development
+
+Throughout this capstone and specific course, I focused on improving existing applications rather than simply creating new projects. This allowed me the opportunity to see my growth and how I could improve or build upon projects I have already done, but with a more complete mindset and bigger overall picture. This process helped strengthen my ability to evaluate existing code, identify areas for improvement, implement enhancements, and consider security and maintainability throughout development.
+
+The original and enhanced artifacts demonstrate my growth as a software developer and my ability to apply computer science concepts to practical problems.
+
 ## About This Portfolio
 
 Welcome to my Computer Science Capstone ePortfolio. This repository showcases the programming knowledge, technical skills, and problem-solving abilities I developed throughout my Computer Science program at Southern New Hampshire University.
@@ -44,6 +50,10 @@ The application demonstrates database connectivity and CRUD operations of creati
 
 Security and maintainability improvements focus on input validation, access management, and audit logging to help protect data and improve application reliability. I was able to enhance this code by finding a bug from the creation method allowing multiple instances of the same name, which caused an error in the deletion process. 
 
+## Conclusion
+
+This ePortfolio represents the knowledge and experience I gained throughout my Computer Science degree. It demonstrates my development as a programmer and my ability to approach software challenges through planning, implementation, testing, and continuous improvement. Overall this is a great display of personal growth and how I can adapt and improve overtime, and my ability to learn. Being able to apply learned skills and growth to new and existing projects displays yet another positive quality of myself and my work in this portfolio.
+
 ## Technical Skills Demonstrated
 
 - C++ programming and software development
@@ -58,12 +68,3 @@ Security and maintainability improvements focus on input validation, access mana
 - Software testing and debugging
 - Code optimization and documentation
 
-## Professional Development
-
-Throughout this capstone and specific course, I focused on improving existing applications rather than simply creating new projects. This allowed me the opportunity to see my growth and how I could improve or build upon projects I have already done, but with a more complete mindset and bigger overall picture. This process helped strengthen my ability to evaluate existing code, identify areas for improvement, implement enhancements, and consider security and maintainability throughout development.
-
-The original and enhanced artifacts demonstrate my growth as a software developer and my ability to apply computer science concepts to practical problems.
-
-## Conclusion
-
-This ePortfolio represents the knowledge and experience I gained throughout my Computer Science degree. It demonstrates my development as a programmer and my ability to approach software challenges through planning, implementation, testing, and continuous improvement. Overall this is a great display of personal growth and how I can adapt and improve overtime, and my ability to learn. Being able to apply learned skills and growth to new and existing projects displays yet another positive quality of myself and my work in this portfolio.
