@@ -10,9 +10,9 @@ The portfolio demonstrates my ability to design, develop, improve, and secure so
 
 ### 1. Software Design and Engineering – Travlr Getaways
 
-**Original Project:** `CS 499 Milestone Two/original/travlr`
+**Original Project:** [View Original Project](CS%20499%20Milestone%20Two/original/travlr)
 
-**Enhanced Project:** `CS 499 Milestone Two/Enhance/travlr`
+**Enhanced Project:** [View Enhanced Project](CS%20499%20Milestone%20Two/Enhance/travlr)
 
 The Travlr Getaways application is a full-stack travel booking application utilizing the "MEAN" stack of MongoDB, Express.js, Angular, and Node.js . This project displays the ability to demonstrate software design, database integration and both front and backend development.
 
