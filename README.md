@@ -22,9 +22,9 @@ The original and enhanced versions are included to demonstrate the development p
 
 ### 2. Algorithms and Data Structures – Pirate Treasure Maze
 
-**Original Project:** [View Original Project](CS%20499%20Milestone%20Three/original)
+**Original Project:** [View Original Python Project](CS%20499%20Milestone%20Three/Griffith_Hayden_ProjectTwoMilestone.py) | [View Notebook](CS%20499%20Milestone%20Three/Griffith_Hayden_ProjectTwoMilestone.ipynb%20(1).html)
 
-**Enhanced Project:** [View Enhanced Project](CS%20499%20Milestone%20Three/Enhance)
+**Enhanced Project:** [View Enhanced Q-Learning Algorithm](CS%20499%20Milestone%20Three/enhanced_qlearning.py)
 
 This project uses reinforcement learning, machine learning languages or MLL and Q-Learning to train an intelligent agent to navigate a maze and locate treasure.
 
@@ -34,9 +34,9 @@ This project demonstrates my understanding of artificial intelligence, machine l
 
 ### 3. Databases – Grazioso Salvare
 
-**Original Project:** [View Original Project](CS%20499%20Milestone%20Four/original)
+**Original Project:** [View Original Project](CS%20499%20Milestone%20Four/CS%20340%20Project%20One.pdf)
 
-**Enhanced Project:** [View Enhanced Project](CS%20499%20Milestone%20Four/Enhance)
+**Enhanced Project:** [View Enhanced Python Application](CS%20499%20Milestone%20Four/Milestone%204.py)
 
 This project uses Python and MongoDB to manage animal shelter records for the Grazioso Salvare organization.
 
